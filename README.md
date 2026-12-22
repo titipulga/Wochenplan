@@ -1,3 +1,5 @@
+![Wochenplan: die vier Tabs und die beiden Homescreen-Widgets (mit Beispieldaten)](docs/preview.png)
+
 # Wochenplan
 
 Minimalistischer Wochenplaner und Stundenplan für Android 8+ (Kotlin, Compose, Material 3) mit zwei interaktiven Homescreen-Widgets.
