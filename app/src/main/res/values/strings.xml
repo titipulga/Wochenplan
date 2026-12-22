@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wochenplan</string>
+    <string name="widget_week_name">Wochenkarte</string>
+    <string name="widget_week_description">Alle 7 Tage auf einen Blick. Bausteine direkt antippen, um sie abzuhaken.</string>
+    <string name="widget_today_name">Heute</string>
+    <string name="widget_today_description">Stundenplan und Bausteine von heute.</string>
+    <string name="widget_loading">Wochenplan wird geladen …</string>
+    <string name="widget_no_blocks">Keine weiteren Termine</string>
+    <string name="widget_no_chips">Keine Bausteine heute</string>
+    <string name="widget_timetable">STUNDENPLAN</string>
+    <string name="widget_chips">BAUSTEINE</string>
+</resources>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Outer frame is the tap target; fill and border are tinted per chip via setColorFilter. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_chip"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:paddingTop="1dp"
+    android:paddingEnd="4dp"
+    android:paddingBottom="1dp">
+
+    <ImageView
+        android:id="@+id/widget_chip_fill"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:importantForAccessibility="no"
+        android:scaleType="fitXY"
+        android:src="@drawable/widget_chip_fill" />
+
+    <ImageView
+        android:id="@+id/widget_chip_border"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:importantForAccessibility="no"
+        android:scaleType="fitXY"
+        android:src="@drawable/widget_chip_border" />
+
+    <LinearLayout
+        android:id="@+id/widget_chip_content"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/widget_chip_icon"
+            android:layout_width="9dp"
+            android:layout_height="9dp"
+            android:layout_marginEnd="3dp"
+            android:importantForAccessibility="no"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/widget_chip_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:includeFontPadding="false"
+            android:maxLines="1" />
+    </LinearLayout>
+</FrameLayout>
